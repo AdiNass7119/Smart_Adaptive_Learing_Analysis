@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+coverage/
+
+.env
+.env.*
+!.env.example
+
+.firebase/
+firebase-debug.log
+
+.DS_Store
+*.log
+
+.vite/
+*.tsbuildinfo
